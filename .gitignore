@@ -1,0 +1,19 @@
+
+#Virtual enviroments
+.venv/ 
+
+
+target/
+logs/
+dbt_packages/
+*.duckdb
+*.duckdb.wal
+profiles.yml
+__pycache__/
+
+
+#Data fields
+data/raw/
+
+data/
+*.duckdb
