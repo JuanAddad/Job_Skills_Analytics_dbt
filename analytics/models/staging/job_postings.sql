@@ -7,5 +7,5 @@ EXCLUDE (
     job_extensions_raw, 
     job_posted_at, 
     job_salary)
-FROM '../data/raw/raw_job_postings_*.parquet'
+FROM {{ source ('raw', 'job_postings') }}
 WHERE error IS NULL
