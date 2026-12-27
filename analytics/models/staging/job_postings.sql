@@ -1,3 +1,6 @@
+{{ config(materialized= 'view') }}
+
+
 SELECT * 
 EXCLUDE (
     search_location, 
