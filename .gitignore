@@ -17,3 +17,6 @@ data/raw/
 
 data/
 *.duckdb
+
+#dbt files
+.user.yml
